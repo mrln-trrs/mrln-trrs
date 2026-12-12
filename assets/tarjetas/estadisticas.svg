@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estad&#237;sticas de GitHub de Marlon Torres Espinoza, Rank: C+</title>
-        <desc id="descId">Estrellas totales: 2, Commits totales  : 1970, PRs totales: 17</desc>
+        <desc id="descId">Estrellas totales: 2, Commits totales  : 1975, PRs totales: 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 200.2266259576355;
+        stroke-dashoffset: 200.18963439943147;
       }
     }
   
